@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed Converter - Premium Document Processing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="ad-banner-top">ADVERTISEMENT PLACEHOLDER (728x90)</div>
+
+    <div class="app-container">
+        <header>
+            <h1>Speed<span>Converter</span></h1>
+            <p>High-Velocity Enterprise Document Pipeline</p>
+        </header>
+
+        <div class="selector-grid">
+            <select id="inputFormat" onchange="updateTargets()">
+                <option value="docx">WORD (.docx)</option>
+                <option value="pptx">POWERPOINT (.pptx)</option>
+                <option value="xlsx">EXCEL (.xlsx)</option>
+                <option value="pdf">PDF (.pdf)</option>
+            </select>
+            <div style="color: var(--neon-glow);">⚡</div>
+            <select id="outputFormat"></select>
+        </div>
+
+        <div class="drop-zone" onclick="document.getElementById('fileInput').click()">
+            <div style="font-size: 3rem; margin-bottom: 10px;">🚀</div>
+            <p id="promptText">Select or drop file vector into matrix pipeline</p>
+            <input type="file" id="fileInput" style="display: none;" onchange="fileQueued()">
+        </div>
+
+        <div class="status-message" id="statusUI">PROCESSING PIPELINE ASSETS... PLEASE WAIT</div>
+
+        <button class="btn-action" id="submitBtn" disabled onclick="uploadAndConvert()">Execute Conversion</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
